@@ -19,6 +19,7 @@ env/
 
 # Databases & local storage
 *.db
+!App-Backend/data/orders.db
 *.db-journal
 *.db-wal
 *.db-shm
