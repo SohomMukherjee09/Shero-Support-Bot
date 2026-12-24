@@ -2,8 +2,7 @@ from typing import Literal
 
 import streamlit as st
 
-from shero_frontend.api_client import delete_thread, list_threads
-from shero_frontend.cache import cached_check_health
+from shero_frontend.api_client import check_health, delete_thread, list_threads
 
 
 def render_thread_list_styles() -> None:
@@ -68,8 +67,9 @@ def render_thread_list_styles() -> None:
     )
 
 
+@st.fragment(run_every="1s")
 def render_health_status() -> None:
-    health = cached_check_health()
+    health = check_health()
     if health.get("ok") and health.get("status") == "ok":
         st.success("Server: Online")
     elif health.get("ok"):
