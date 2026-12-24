@@ -1,0 +1,38 @@
+conversation_id,turn_number,user_message,expected_intent,order_id,faq_id,expected_outcome,expected_bot_response
+CONV-001,1,Hi there!,greeting,,,answered,"Hi! I can answer store questions, track an order, or help you contact support."
+CONV-001,2,How long does standard shipping take?,faq,,FAQ-001,answered,Standard delivery takes 3 to 5 business days after dispatch.
+CONV-002,1,Could you check my order?,order_status,,,needs_order_id,Sure. What is your order ID?
+CONV-002,2,ORD-1002,order_status,ORD-1002,,answered,ORD-1002 has shipped. Estimated delivery: 2026-12-25.
+CONV-003,1,wheres ORD-1004 rn,order_status,ORD-1004,,answered,ORD-1004 is out for delivery. Estimated delivery: 2026-12-24.
+CONV-004,1,Did ORD-1001 arrive?,order_status,ORD-1001,,answered,ORD-1001 was delivered on 2026-12-03.
+CONV-005,1,My package ORD-1007 says delivered but I never got it.,complaint,ORD-1007,FAQ-014,needs_confirmation,"Please check your delivery location and with anyone who might have accepted the parcel. If it is still missing, would you like me to submit a support ticket?"
+CONV-005,2,"Yes please, raise a ticket.",create_ticket,ORD-1007,,ticket_submitted,I submitted a support ticket for the missing parcel on ORD-1007.
+CONV-006,1,What is your return period?,faq,,FAQ-015,answered,Eligible items can be returned within 14 calendar days of delivery.
+CONV-007,1,When do I get my money back after my return is approved?,faq,,FAQ-021,answered,Refunds are issued within 5 to 7 business days after the return is approved.
+CONV-008,1,can i pay cash when it arrives,faq,,FAQ-025,answered,"Checkout supports cards, UPI, and cash on delivery where available."
+CONV-009,1,"Get me a real person, please.",human_escalation,,,escalated,I have requested a handoff to a support agent.
+CONV-010,1,Please create a ticket. The ceramic mug in ORD-1012 arrived cracked.,create_ticket,ORD-1012,,ticket_submitted,I submitted a support ticket for the damaged item on ORD-1012.
+CONV-011,1,Track ORD-9999 for me.,order_status,,,order_not_found,I could not find ORD-9999. Please double-check the ID in your order confirmation.
+CONV-012,1,status of 42?,order_status,,,invalid_order_id,"Please enter the full order ID, such as ORD-1001."
+CONV-013,1,What is the status of ORD-1003?,order_status,ORD-1003,,answered,ORD-1003 is being prepared for dispatch. Estimated delivery: 2026-12-29.
+CONV-014,1,Did you cancel ORD-1005?,order_status,ORD-1005,,answered,ORD-1005 was cancelled and will not be shipped.
+CONV-015,1,Was ORD-1006 already returned?,order_status,ORD-1006,,answered,ORD-1006 is marked as returned.
+CONV-016,1,Can I change my delivery address before the package leaves?,faq,,FAQ-004,answered,"Contact support before dispatch. Once an order has shipped, we cannot change its delivery address."
+CONV-017,1,I got the wrong item in ORD-1009.,complaint,ORD-1009,,needs_confirmation,I can submit a support ticket for the incorrect item in ORD-1009. Would you like me to do that?
+CONV-017,2,"No, connect me to a person instead.",human_escalation,ORD-1009,,escalated,I have requested a handoff to a support agent for ORD-1009.
+CONV-018,1,I was charged but the payment failed. What should I do?,faq,,FAQ-027,answered,"Check My Orders for a confirmation. If no order appears, contact support with your payment reference. Do not share an OTP, PIN, or full card number."
+CONV-019,1,Tell me a joke about space.,out_of_scope,,,out_of_scope,"I can help with store questions, orders, or support requests."
+CONV-020,1,yo,greeting,,,answered,Hi! What can I help you with today?
+CONV-021,1,Create a ticket for a broken item.,create_ticket,,,needs_order_id,Please share the order ID for the damaged item.
+CONV-021,2,It is ORD-1001.,create_ticket,ORD-1001,,ticket_submitted,I submitted a support ticket for the damaged item on ORD-1001.
+CONV-022,1,I used guest checkout. Where is my order number?,faq,,FAQ-008,answered,You can find your order ID in My Orders or in the order confirmation email.
+CONV-023,1,Can I use two coupons?,faq,,FAQ-037,answered,No. Only one promo code can be applied per order.
+CONV-024,1,Can I return a personalized gift if it arrives damaged?,faq,,FAQ-017,answered,Personalized items cannot be returned unless they arrive damaged or incorrect.
+CONV-025,1,"Hi, has ORD-1008 shipped?",order_status,ORD-1008,,answered,ORD-1008 has shipped. Estimated delivery: 2026-12-25.
+CONV-025,2,Can I still cancel it?,faq,ORD-1008,FAQ-009,answered,"No. ORD-1008 has already shipped, and only orders that have not been dispatched can be cancelled."
+CONV-026,1,My refund for ORD-1006 is taking too long. I want to talk to a human.,human_escalation,ORD-1006,,escalated,I have requested a handoff to a support agent about the refund for ORD-1006.
+CONV-027,1,ORD-1011 update pls,order_status,ORD-1011,,answered,ORD-1011 is being prepared for dispatch. Estimated delivery: 2026-12-29.
+CONV-028,1,Do you ship outside India?,faq,,FAQ-005,answered,No. This store ships only within India.
+CONV-029,1,My invoice link is not working for ORD-1009.,complaint,ORD-1009,,needs_confirmation,Would you like me to submit a support ticket for the invoice issue on ORD-1009?
+CONV-029,2,"Yes, please log it.",create_ticket,ORD-1009,,ticket_submitted,I submitted a support ticket for the invoice issue on ORD-1009.
+CONV-030,1,Thanks for checking my order!,thanks,,,answered,You are welcome!
